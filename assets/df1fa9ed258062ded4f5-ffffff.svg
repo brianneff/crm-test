@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3.75 35h32.5m-30-30v30m17.5-30v30m10-22.5V35m-22.5-23.75h1.25m-1.25 5h1.25m-1.25 5h1.25m5-10h1.25m-1.25 5h1.25m-1.25 5h1.25M11.25 35v-5.625c0-1.035.84-1.875 1.875-1.875h3.75c1.035 0 1.875.84 1.875 1.875V35M5 5h20m-1.25 7.5H35m-6.25 6.25h.012v.012h-.012v-.012zm0 5h.012v.012h-.012v-.012zm0 5h.012v.012h-.012v-.012z" />
+</svg>
